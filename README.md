@@ -1,4 +1,4 @@
-# CodeAlpha Cyber Security Internship – Task 2  
+
 # Password Strength Checker using Python
 
 ## 📌 Project Overview:
@@ -164,8 +164,6 @@ It serves as a strong foundation for understanding authentication security, secu
 
 ---
 
-## 🏅 Internship Domain:
-**Cyber Security – CodeAlpha**
 
 ## 👩‍💻 Developed By:
 **Thatchayaini R**
